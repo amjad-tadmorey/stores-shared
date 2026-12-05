@@ -1,0 +1,21 @@
+{
+  "name": "stores-shared",
+  "version": "1.0.0",
+  "description": "shared enums for the stores app (express, panel, frontstore)",
+  "main": "./index.js",
+  "module": "./index.mjs",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs",
+      "require": "./index.js"
+    }
+  },
+  "files": ["index.js", "index.mjs", "index.d.ts", "enums.json"],
+  "scripts": {
+    "build": "node scripts/build.js",
+    "sql": "node scripts/print-sql.js"
+  },
+  "license": "UNLICENSED"
+}
