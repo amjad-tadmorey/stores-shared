@@ -1,7 +1,7 @@
 // AUTO-GENERATED from enums.json. Do not edit. Run: npm run build
 "use strict";
-const OrderStatus = Object.freeze({ new: "new", preparing: "preparing", ready: "ready", picked: "picked", delivered: "delivered", closed: "closed", canceled: "canceled" });
-const ORDER_STATUS_LIST = Object.freeze(["new", "preparing", "ready", "picked", "delivered", "closed", "canceled"]);
+const OrderStatus = Object.freeze({ new: "new", preparing: "preparing", ready: "ready", picked: "picked", delivered: "delivered", returning: "returning", returned: "returned", closed: "closed", canceled: "canceled" });
+const ORDER_STATUS_LIST = Object.freeze(["new", "preparing", "ready", "picked", "delivered", "returning", "returned", "closed", "canceled"]);
 const PaymentStatus = Object.freeze({ unpaid: "unpaid", paid: "paid", refunded: "refunded" });
 const PAYMENT_STATUS_LIST = Object.freeze(["unpaid", "paid", "refunded"]);
 const PaymentMethod = Object.freeze({ cod: "cod", shamcash: "shamcash" });
