@@ -1,53 +1,235 @@
 {
   "enums": {
-    "OrderStatus": ["new", "preparing", "ready", "picked", "delivered", "closed", "canceled"],
-    "PaymentStatus": ["unpaid", "paid", "refunded"],
-    "PaymentMethod": ["cod", "shamcash"],
-    "Currency": ["USD", "SYP"],
-    "ActiveStatus": ["active", "inactive"],
-    "AppliesTo": ["all", "certain"],
-    "DiscountValueType": ["percentage", "fixed_amount"],
-    "VoucherRule": ["amount_products", "amount_spend"],
-    "OrderItemStatus": ["added", "updated", "prepared", "picked"],
-    "PaymentTxStatus": ["pending", "completed", "expired", "cancelled", "requires_review"],
-    "PaymentTxType": ["payment", "refund"],
-    "PaymentProvider": ["shamcash"],
-    "GiftCardItemStatus": ["pending", "active", "void"],
-    "ReplyType": ["public", "private"],
-    "SelectionType": ["single", "multiple"],
-    "SizeUnit": ["cm", "in"],
-    "OfferType": ["storewide", "bogo", "voucher"],
-    "MediaType": ["image", "video", "panorama", "model"],
-    "ReviewSort": ["newest", "highest", "lowest"],
-    "ReportTab": ["sales", "low_stock", "customers"],
-    "HomePeriod": ["today", "yesterday", "7d", "30d", "90d", "this_month", "last_month", "this_year", "last_year", "all"]
+    "OrderStatus": [
+      "new",
+      "preparing",
+      "ready",
+      "picked",
+      "delivered",
+      "returning",
+      "returned",
+      "closed",
+      "canceled"
+    ],
+    "PaymentStatus": [
+      "unpaid",
+      "paid",
+      "refunded"
+    ],
+    "PaymentMethod": [
+      "cod",
+      "shamcash"
+    ],
+    "Currency": [
+      "USD",
+      "SYP"
+    ],
+    "ActiveStatus": [
+      "active",
+      "inactive"
+    ],
+    "AppliesTo": [
+      "all",
+      "certain"
+    ],
+    "DiscountValueType": [
+      "percentage",
+      "fixed_amount"
+    ],
+    "VoucherRule": [
+      "amount_products",
+      "amount_spend"
+    ],
+    "OrderItemStatus": [
+      "added",
+      "updated",
+      "prepared",
+      "picked"
+    ],
+    "PaymentTxStatus": [
+      "pending",
+      "completed",
+      "expired",
+      "cancelled",
+      "requires_review"
+    ],
+    "PaymentTxType": [
+      "payment",
+      "refund"
+    ],
+    "PaymentProvider": [
+      "shamcash"
+    ],
+    "GiftCardItemStatus": [
+      "pending",
+      "active",
+      "void"
+    ],
+    "ReplyType": [
+      "public",
+      "private"
+    ],
+    "SelectionType": [
+      "single",
+      "multiple"
+    ],
+    "SizeUnit": [
+      "cm",
+      "in"
+    ],
+    "OfferType": [
+      "storewide",
+      "bogo",
+      "voucher"
+    ],
+    "MediaType": [
+      "image",
+      "video",
+      "panorama",
+      "model"
+    ],
+    "ReviewSort": [
+      "newest",
+      "highest",
+      "lowest"
+    ],
+    "ReportTab": [
+      "sales",
+      "low_stock",
+      "customers"
+    ],
+    "HomePeriod": [
+      "today",
+      "yesterday",
+      "7d",
+      "30d",
+      "90d",
+      "this_month",
+      "last_month",
+      "this_year",
+      "last_year",
+      "all"
+    ]
   },
   "groups": {
-    "FINAL_ORDER_STATUSES": ["closed", "canceled"],
-    "PREP_ORDER_STATUSES": ["new", "preparing"],
-    "DELIVERY_LIST_ORDER_STATUSES": ["ready"],
-    "CANCELABLE_ORDER_STATUSES": ["new", "preparing", "ready", "picked"]
+    "FINAL_ORDER_STATUSES": [
+      "closed",
+      "canceled"
+    ],
+    "PREP_ORDER_STATUSES": [
+      "new",
+      "preparing"
+    ],
+    "DELIVERY_LIST_ORDER_STATUSES": [
+      "ready"
+    ],
+    "CANCELABLE_ORDER_STATUSES": [
+      "new",
+      "preparing",
+      "ready",
+      "picked"
+    ]
   },
   "db": [
-    ["order", "status", "OrderStatus"],
-    ["order", "payment_method", "PaymentMethod"],
-    ["order", "payment_status", "PaymentStatus"],
-    ["order_item", "status", "OrderItemStatus"],
-    ["collection", "status", "ActiveStatus"],
-    ["storewide_discount", "status", "ActiveStatus"],
-    ["storewide_discount", "value_type", "DiscountValueType"],
-    ["storewide_discount", "applied_to", "AppliesTo"],
-    ["bogo_discount", "status", "ActiveStatus"],
-    ["bogo_discount", "applied_to", "AppliesTo"],
-    ["voucher", "rule", "VoucherRule"],
-    ["voucher", "applied_to", "AppliesTo"],
-    ["product_bundle", "status", "ActiveStatus"],
-    ["review", "reply_type", "ReplyType"],
-    ["addon_group", "selection_type", "SelectionType"],
-    ["size_chart", "unit", "SizeUnit"],
-    ["payment_transaction", "type", "PaymentTxType"],
-    ["payment_transaction", "status", "PaymentTxStatus"],
-    ["store_payment_method", "provider", "PaymentProvider"],
-    ["gift_card_item", "status", "GiftCardItemStatus"]
+    [
+      "order",
+      "status",
+      "OrderStatus"
+    ],
+    [
+      "order",
+      "payment_method",
+      "PaymentMethod"
+    ],
+    [
+      "order",
+      "payment_status",
+      "PaymentStatus"
+    ],
+    [
+      "order_item",
+      "status",
+      "OrderItemStatus"
+    ],
+    [
+      "collection",
+      "status",
+      "ActiveStatus"
+    ],
+    [
+      "storewide_discount",
+      "status",
+      "ActiveStatus"
+    ],
+    [
+      "storewide_discount",
+      "value_type",
+      "DiscountValueType"
+    ],
+    [
+      "storewide_discount",
+      "applied_to",
+      "AppliesTo"
+    ],
+    [
+      "bogo_discount",
+      "status",
+      "ActiveStatus"
+    ],
+    [
+      "bogo_discount",
+      "applied_to",
+      "AppliesTo"
+    ],
+    [
+      "voucher",
+      "rule",
+      "VoucherRule"
+    ],
+    [
+      "voucher",
+      "applied_to",
+      "AppliesTo"
+    ],
+    [
+      "product_bundle",
+      "status",
+      "ActiveStatus"
+    ],
+    [
+      "review",
+      "reply_type",
+      "ReplyType"
+    ],
+    [
+      "addon_group",
+      "selection_type",
+      "SelectionType"
+    ],
+    [
+      "size_chart",
+      "unit",
+      "SizeUnit"
+    ],
+    [
+      "payment_transaction",
+      "type",
+      "PaymentTxType"
+    ],
+    [
+      "payment_transaction",
+      "status",
+      "PaymentTxStatus"
+    ],
+    [
+      "store_payment_method",
+      "provider",
+      "PaymentProvider"
+    ],
+    [
+      "gift_card_item",
+      "status",
+      "GiftCardItemStatus"
+    ]
   ]
 }

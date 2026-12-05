@@ -1,7 +1,7 @@
 // AUTO-GENERATED from enums.json. Do not edit. Run: npm run build
-export declare const OrderStatus: { readonly new: "new"; readonly preparing: "preparing"; readonly ready: "ready"; readonly picked: "picked"; readonly delivered: "delivered"; readonly closed: "closed"; readonly canceled: "canceled" };
+export declare const OrderStatus: { readonly new: "new"; readonly preparing: "preparing"; readonly ready: "ready"; readonly picked: "picked"; readonly delivered: "delivered"; readonly returning: "returning"; readonly returned: "returned"; readonly closed: "closed"; readonly canceled: "canceled" };
 export type OrderStatus = (typeof OrderStatus)[keyof typeof OrderStatus];
-export declare const ORDER_STATUS_LIST: readonly ["new", "preparing", "ready", "picked", "delivered", "closed", "canceled"];
+export declare const ORDER_STATUS_LIST: readonly ["new", "preparing", "ready", "picked", "delivered", "returning", "returned", "closed", "canceled"];
 export declare const PaymentStatus: { readonly unpaid: "unpaid"; readonly paid: "paid"; readonly refunded: "refunded" };
 export type PaymentStatus = (typeof PaymentStatus)[keyof typeof PaymentStatus];
 export declare const PAYMENT_STATUS_LIST: readonly ["unpaid", "paid", "refunded"];
